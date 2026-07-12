@@ -14,11 +14,8 @@ export default function Layout() {
                 navItems={[
                   { name: "Menu", href: "#menu" },
                   { name: "Find Us", href: "#locations" },
-                  { name: "Order Now", href: "https://tally.so/r/ob1MOV" },
-                  { name: "Get in touch", href: "https://t.me/SbQkYDjJ" },
-                  { name: "Whatsapp", href: "https://wa.me/992008081512" },
                 ]}
-                ctaButton={{ text: "Order Now", href: "https://tally.so/r/ob1MOV" }}
+                ctaButton={{ text: "Order Now", href: "#order" }}
               />
       <main className="flex-grow">
         <Outlet />
@@ -42,9 +39,9 @@ export default function Layout() {
                   },
                   {
                     items: [
-                      { label: "Order Now", href: "https://tally.so/r/ob1MOV" },
-                      { label: "Get in touch", href: "https://t.me/SbQkYDjJ" },
-                      { label: "Whatsapp", href: "https://wa.me/992008081512" },
+                      { label: "Contact", href: "#contact" },
+                      { label: "Careers", href: "#careers" },
+                      { label: "Gift Cards", href: "#gift-cards" },
                     ],
                   },
                 ]}
