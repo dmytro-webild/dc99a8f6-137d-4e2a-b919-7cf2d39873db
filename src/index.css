@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 /* Joe's Coffee - Cream & Espresso */
 @import url("https://fonts.cdnfonts.com/css/messy-handwritten");
 @import "tailwindcss";
@@ -90,7 +90,7 @@
   --color-background-accent: var(--background-accent);
 
   /* Fonts */
-  --font-sans: 'Open Sans', sans-serif;
+  --font-sans: 'Inter', sans-serif;
   --font-serif: "Messy Handwritten", sans-serif;
   --font-tight: "Inter Tight", sans-serif;
   --font-mono: monospace;
@@ -140,7 +140,7 @@ body {
   margin: 0;
   background-color: var(--background);
   color: var(--foreground);
-  font-family: 'Open Sans', sans-serif;
+  font-family: 'Inter', sans-serif;
   position: relative;
   min-height: 100vh;
   overscroll-behavior: none;
